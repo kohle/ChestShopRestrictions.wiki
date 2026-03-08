@@ -1,0 +1,22 @@
+![ChestShopRestrictionslatest release version](https://img.shields.io/github/v/release/kohle/ChestShopRestrictions)
+![ChestShopRestrictionslatest release downloads](https://img.shields.io/github/downloads/kohle/ChestShopRestrictions/latest/total)
+![ChestShopRestrictionstotal downloads](https://img.shields.io/github/downloads/kohle/ChestShopRestrictions/total)
+![ChestShopRestrictionslicense](https://img.shields.io/github/license/kohle/ChestShopRestrictions)
+
+ChestShopRestrictions is a [Paper](https://papermc.io/) plugin that adds limits for [ChestShop](https://github.com/ChestShop-authors/ChestShop-3) by Phoenix616.
+
+### Features
+- Set a global minimum price for buying and selling items.
+- Set a global requirement to use whole numbers (no decimals) for prices.
+- Enforce a maximum number of shops [based on permissions](https://github.com/kohle/ChestShopRestrictions/wiki/Shop-Creation-Limits).
+- Configurable player messages using [MiniMessage format](https://docs.papermc.io/adventure/minimessage/) and placeholders.
+
+### Configuration and Storage
+* The plugin configuration is stored in `/plugins/ChestShopRestrictions/config.yml`.
+* The player's chest shop count is stored in `/plugins/ChestShopRestrictions/data.yml`.
+
+### Compatibility
+* Requires [ChestShop](https://github.com/ChestShop-authors/ChestShop-3) by Phoenix616.
+* Tested on Paper and Minecraft 1.21.11.
+
+![ChestShopRestrictions statistics](https://bstats.org/signatures/bukkit/ChestShopRestrictions.svg)
