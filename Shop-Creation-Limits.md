@@ -1,8 +1,7 @@
 ChestShopRestrictions can limit how many ChestShops a player is allowed to create. This can be used to give different ranks different shop limits (for example, Members can create 3 shops, VIPs can create 6, etc.).
 
-> **Important:** The plugin only tracks shops created after it has been installed.
->
-> Existing shops made before installation will **NOT** be counted.
+> [!IMPORTANT]
+> The plugin only tracks shops created after it has been installed. Existing shops made before installation will **NOT** be counted.
 
 ### How It Works
 
