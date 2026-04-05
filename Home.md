@@ -1,7 +1,8 @@
-![ChestShopRestrictionslatest release version](https://img.shields.io/github/v/release/kohle/ChestShopRestrictions)
-![ChestShopRestrictionslatest release downloads](https://img.shields.io/github/downloads/kohle/ChestShopRestrictions/latest/total)
-![ChestShopRestrictionstotal downloads](https://img.shields.io/github/downloads/kohle/ChestShopRestrictions/total)
-![ChestShopRestrictionslicense](https://img.shields.io/github/license/kohle/ChestShopRestrictions)
+![ChestShopRestrictions latest release version](https://img.shields.io/github/v/release/kohle/ChestShopRestrictions)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/kohle/ChestShopRestrictions/ci.yml)
+![ChestShopRestrictions latest release downloads](https://img.shields.io/github/downloads/kohle/ChestShopRestrictions/latest/total)
+![ChestShopRestrictions total downloads](https://img.shields.io/github/downloads/kohle/ChestShopRestrictions/total)
+![ChestShopRestrictions license](https://img.shields.io/github/license/kohle/ChestShopRestrictions)
 
 ChestShopRestrictions is a [Paper](https://papermc.io/) plugin that adds limits for [ChestShop](https://github.com/ChestShop-authors/ChestShop-3) by Phoenix616.
 
